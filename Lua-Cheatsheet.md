@@ -1,25 +1,21 @@
-# Lua Cheat Sheet
+All the code below can be executed in Lua
 
-## Hello world!
-
-``lua
--- This is a comment
+```lua
+-- This is a line comment
 
 print("Hello there!") -- prints out Hello there!
-```
+print(25)
 
-## Variables
+-- Variables
+name = "John"    -- this is a string variable
+age = 14         -- this is a number variable
+working = false  -- this is a boolean variable
+money = nil      -- this is no-value
 
-```lua
-name = "John" -- this is a string
-age = 14
-working = false
-money = nil
-
+-- You can concatenate variables
 print("My name is " + name + " and I'm " + age + " years old")
-```
 
-```lua
+-- this is a table
 player = {
 	name = "Paul O'Connell",
 	age = 35,
@@ -30,14 +26,12 @@ player.weight = 110
 print(player.name)
 print(player.age)
 print(player.captain)
-```
 
-## Statements
+-- Statements
 
 
-## Functions
+-- Functions
 
-```lua
 function sum(a, b)
 	return a + b
 end
