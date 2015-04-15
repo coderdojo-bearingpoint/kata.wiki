@@ -1,7 +1,7 @@
 All the code below can be executed in Lua
 
 ```lua
--- This is a line comment
+-- This is a comment
 
 print("Hello there!") -- prints out Hello there!
 print(25)
@@ -25,15 +25,18 @@ player = {
 }
 player.weight = 110     -- you can add more fields after the table is created
 player["weight"] = 110  -- this is another way of doing the same
+
 player2 = {}            -- this is an empty table
 
 print(player.age)
 print(player.name .. " is the same as " .. player["name"])
 
+player.age = nil  -- this deletes the age field
+
 -- Statements
 
 
--- this is a function that sums two numbers "a" and "b"
+-- this defines a function that sums two numbers "a" and "b"
 function sum(a, b)
 	return a + b
 end
